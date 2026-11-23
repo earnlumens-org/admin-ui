@@ -46,6 +46,7 @@
     "vue-tsc": "^3.2.5"
   },
   "overrides": {
+    "@stellar/stellar-sdk": "^17.3.0",
     "unplugin-fonts": {
       "vite": "^8.0.0"
     }
