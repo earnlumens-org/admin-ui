@@ -23,6 +23,8 @@ npm run type-check
 npm run lint
 ```
 
+`npm run build` first runs the test suite (`npm run test`) and stops if it fails. Cloudflare Pages and the pull-request check run this same command.
+
 ## Base Structure
 
 - `src/` main application
